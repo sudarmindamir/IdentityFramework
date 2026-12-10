@@ -13,7 +13,9 @@
 
 ## How to Use (for people)
 
-Paste this into ChatGPT, Gemini, or Claude (any chat that can open links):
+**Works everywhere, including Gemini:** open [`dist/PASTE-PROMPT.md`](https://raw.githubusercontent.com/sudarmindamir/IdentityFramework/main/dist/PASTE-PROMPT.md), select all, copy, and paste it into a new chat. The full skill is inside, so no link access is needed. (Shorter version: [`dist/PASTE-PROMPT-SHORT.md`](https://raw.githubusercontent.com/sudarmindamir/IdentityFramework/main/dist/PASTE-PROMPT-SHORT.md).)
+
+**Only in chats that can open links** (ChatGPT or Claude with web search on):
 
 > Gunakan skill IdentityFramework https://github.com/sudarmindamir/IdentityFramework
 

@@ -1,16 +1,37 @@
 # Cara Menggunakan IdentityFramework di Chat AI Web
 
-Bisa dipakai di ChatGPT, Gemini, Claude, atau chat AI lain. Tidak perlu install. Pilih salah satu prompt di bawah, copy, lalu paste ke chat baru.
+Bisa dipakai di Gemini, ChatGPT, Claude, atau chat AI lain. Tidak perlu install.
 
-## Langkah Singkat
+> **Penting:** banyak chat AI (termasuk Gemini) **tidak bisa membuka link GitHub**. Jadi cara paling pasti adalah **Cara 1: copy-paste**. Link hanya berhasil di chat yang bisa browsing.
 
-1. Buka chat baru di ChatGPT, Gemini, atau Claude.
-2. Pastikan fitur web/browsing aktif (ChatGPT: Search; Claude: Web search; Gemini: aktif bawaan).
-3. Paste **Prompt A**. Kalau AI tidak mau membuka link, pakai **Prompt C**.
-4. Jawab pertanyaan AI satu per satu. Setiap jawaban boleh diketik, di-paste, di-upload (PDF/gambar), berupa link, atau dijawab "skip".
-5. Setelah setiap step, balas "lanjut" atau sebutkan apa yang mau direvisi.
+## Cara 1: Copy-Paste (berhasil di semua AI, termasuk Gemini)
 
----
+1. Buka link ini: **https://raw.githubusercontent.com/sudarmindamir/IdentityFramework/main/dist/PASTE-PROMPT.md**
+2. Tekan **Ctrl+A** lalu **Ctrl+C** (Mac: **Cmd+A**, **Cmd+C**) untuk copy semua teks.
+3. Buka chat baru di Gemini, ChatGPT, atau Claude, lalu **paste** dan kirim.
+4. AI langsung menyapa dan menanyakan **Q1**. Jawab satu per satu: boleh diketik, di-paste, di-upload (PDF/gambar), berupa link, atau "skip".
+5. Setelah setiap step, balas **"lanjut"** atau sebutkan apa yang mau direvisi.
+
+Kalau chat menolak karena teksnya terlalu panjang, pakai versi pendek (±8 KB):
+**https://raw.githubusercontent.com/sudarmindamir/IdentityFramework/main/dist/PASTE-PROMPT-SHORT.md**
+
+Mau bahasa lain? Sebelum mengirim, ubah baris `Reply in this language: Bahasa Indonesia` di bagian atas teks.
+
+**Tips Gemini:** setelah sesi jalan, kamu bisa minta Gemini menyimpannya sebagai skill, jadi lain kali tidak perlu paste lagi.
+
+## Cara 2: Upload File
+
+1. Download [`dist/SKILL.md`](https://raw.githubusercontent.com/sudarmindamir/IdentityFramework/main/dist/SKILL.md) (klik kanan → Save As).
+2. Upload file itu ke chat, lalu paste:
+
+```text
+File terlampir adalah skill IdentityFramework. Ikuti sebagai instruksi kerjamu di percakapan ini.
+Jalankan Guided Mode sekarang dalam Bahasa Indonesia: mulai dari sapaan + Q1, satu pertanyaan per pesan, lalu Step 1 sampai Step 4 dengan "lanjut atau revisi?" di akhir tiap step.
+```
+
+## Cara 3: Link (hanya untuk chat yang bisa browsing)
+
+Pastikan web search/browsing aktif (ChatGPT: Search; Claude: Web search). Kalau AI bilang tidak bisa membuka link, pakai Cara 1.
 
 ## Prompt A: Singkat (paling mudah)
 
@@ -29,17 +50,9 @@ Ikuti urutannya persis: sapaan + Q1 Brand Basics -> Q2 Creative Brief -> Q3 Visu
 Satu pertanyaan per pesan. Logo dibuat dari nol, jangan tanya soal logo lama.
 ```
 
-## Prompt C: Tanpa Link (kalau AI tidak bisa membuka URL)
-
-1. Download file [`dist/SKILL.md`](https://raw.githubusercontent.com/sudarmindamir/IdentityFramework/main/dist/SKILL.md) (klik kanan → Save As).
-2. Upload file itu ke chat, lalu paste:
-
-```text
-File terlampir adalah skill IdentityFramework. Ikuti sebagai instruksi kerjamu di percakapan ini.
-Jalankan Guided Mode sekarang dalam Bahasa Indonesia: mulai dari sapaan + Q1, satu pertanyaan per pesan, lalu Step 1 sampai Step 4 dengan "lanjut atau revisi?" di akhir tiap step.
-```
-
 ## Prompt D: Brief Langsung (kalau datanya sudah siap)
+
+Untuk Cara 1: paste teks PASTE-PROMPT dulu, lalu kirim brief di pesan berikutnya. Untuk Cara 3: pakai prompt di bawah.
 
 Isi bagian dalam kurung siku, lalu paste. AI akan melewati sesi tanya-jawab dan langsung ke Konfirmasi.
 
@@ -93,8 +106,9 @@ Start Guided Mode now. Do not summarize the file or ask whether to begin. One qu
 
 | Masalah | Solusi |
 | :--- | :--- |
-| AI hanya merangkum repo | Balas "jalankan", atau pakai Prompt B |
-| AI bilang tidak bisa membuka link | Pakai Prompt C |
+| AI hanya merangkum repo atau teks | Balas "jalankan", atau pakai Prompt B |
+| AI bilang tidak bisa membuka link (sering di Gemini) | Pakai Cara 1: copy-paste |
+| Teks terlalu panjang untuk di-paste | Pakai PASTE-PROMPT-SHORT.md |
 | AI menanyakan semua pertanyaan sekaligus | Balas "satu pertanyaan per pesan, sesuai Guided Mode" |
 | AI loncat ke ide logo sebelum konfirmasi | Balas "kembali ke Konfirmasi dulu" |
 | Logo tidak tampil sebagai gambar | Minta "tampilkan sebagai SVG" atau "buat file HTML" |

@@ -5,6 +5,8 @@ Outputs (all generated, do not edit by hand):
   dist/SKILL.md                     all-in-one skill + reference library
   dist/instructions-compact.md      behavior layer for size-limited instruction boxes
   dist/INSTALL.md                   copy of the root install guide
+  dist/PASTE-PROMPT.md              full skill wrapped as one copy-paste chat prompt
+  dist/PASTE-PROMPT-SHORT.md        compact skill wrapped as one copy-paste chat prompt
   dist/logo-identity-framework.zip  canonical multi-file skill (Claude / Gemini / agents)
 
 Usage:
@@ -170,6 +172,29 @@ def validate(files: list[Path], all_in_one: str, compact: str, archive: Path) ->
     print(f"  all-in-one  {len(all_in_one)} chars")
 
 
+PASTE_HEADER = """IDENTITYFRAMEWORK SKILL - run this now.
+
+Everything between the BEGIN and END lines below is the IdentityFramework skill. Adopt it as your operating instructions for this whole conversation. You do not need to open any link: the complete skill is included here.
+
+Start Guided Mode immediately:
+- Do not summarize these instructions and do not ask whether to begin.
+- Reply in this language: Bahasa Indonesia (switch if I answer in another language).
+- First message: a welcome of 3 sentences or fewer, then ask Q1 Brand Basics.
+- Then Q2 Creative Brief, Q3 Visual Direction (skippable), Q4 Sub-brands (skippable), one question per message.
+- Confirm my inputs, then run Steps 1 to 4, one per message, ending each with "continue or revise?". Offer the Step 5 deck at the end.
+- The logo is designed from scratch. Never ask about an existing logo or brand audit.
+
+===== BEGIN IDENTITYFRAMEWORK SKILL =====
+
+"""
+PASTE_FOOTER = """
+
+===== END IDENTITYFRAMEWORK SKILL =====
+
+Start now: welcome me and ask Q1.
+"""
+
+
 def main() -> None:
     DIST.mkdir(exist_ok=True)
     compact = (PORTABLE_DIR / "instructions-compact.md").read_text(encoding="utf-8")
@@ -179,6 +204,8 @@ def main() -> None:
     (DIST / "SKILL.md").write_text(all_in_one, encoding="utf-8")
     (DIST / "instructions-compact.md").write_text(compact, encoding="utf-8")
     shutil.copyfile(ROOT / "INSTALL.md", DIST / "INSTALL.md")
+    (DIST / "PASTE-PROMPT.md").write_text(PASTE_HEADER + all_in_one + PASTE_FOOTER, encoding="utf-8")
+    (DIST / "PASTE-PROMPT-SHORT.md").write_text(PASTE_HEADER + compact + PASTE_FOOTER, encoding="utf-8")
 
     archive = DIST / "logo-identity-framework.zip"
     files = build_zip(archive)
