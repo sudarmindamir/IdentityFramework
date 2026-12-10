@@ -14,7 +14,7 @@ Classify every visual signifier into one of three Peircean categories:
 
 | Sign Type | Definition | Role in Logo Systems |
 | :--- | :--- | :--- |
-| **Icon** | Directly and literally depicts the object, name, or service. | Useful for initial brainstorming and audit baseline; often discarded if too obvious or dated. |
+| **Icon** | Directly and literally depicts the object, name, or service. | Useful for initial brainstorming baseline; often discarded if too obvious or dated. |
 | **Index** | Indirectly suggests the product, method, or value through a logical visual link (cause, geometry, motion, structure). | Primary territory for mature B2B marks: bridges strategic insight with visual originality. |
 | **Symbol** | Has no direct literal link to the product or service; acquires meaning through consistent cultural agreement and Brand Activation. | Powerful for scalable multi-brand systems, provided concrete activation touchpoints are defined (stamps, watermarks, sub-brand badges, merchandise). |
 

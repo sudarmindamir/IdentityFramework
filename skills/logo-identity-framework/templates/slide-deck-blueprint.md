@@ -6,8 +6,8 @@ Use this exact slide order and copy structure when generating the client-ready 1
 | :--- | :--- | :--- | :--- |
 | **01** | `Main Idea` | Editorial Split | Left muted label `Main Idea`; top-right 2-line white headline (4-6 words total); bottom-right 4-to-5 line muted narrative unifying positioning, visual system, and ecosystem. |
 | **02** | `Visual Synthesis` | Editorial Grid | Top-left 2-line synthesis statement; top-right `Keywords:` list (5-6 traits from brief); structured dark grid showcasing visual tone, texture, and palette discipline. |
-| **03** | `Brand Audit & Positioning` | Clean 2-Column Editorial | Left: audit gaps solved (legacy mark, fragmented palette/type, sub-brand disconnect). Right: positioning anchor, target buying committee, and selective commercial posture. |
-| **04** | `Logo References` | Rationale + Grid | 3-line rationale explaining how geometric benchmarks replace legacy tropes; clean grid of approved studio reference names and geometric principles. |
+| **03** | `Brand Positioning` | Clean 2-Column Editorial | Left: what the brand is and what the new mark must express. Right: positioning anchor, target buying committee, and selective commercial posture. |
+| **04** | `Logo References` | Rationale + Grid | 3-line rationale explaining how geometric benchmarks replace category cliches; clean grid of approved studio reference names and geometric principles. |
 | **05** | `Typography` | Type Specimen | Primary typeface `Inter` showcase: `Aa Bb Cc`, weight scale (`Thin` to `Black`), full alphanumeric character set, and strict H1/H2/Label hierarchy rules. |
 | **06** | `Logo Form` | Minimal Section Divider | Pure `#000000` canvas with only top-left white heading `Logo Form`. Signals transition to monochrome pure-form testing. |
 | **07** | `Idea Articulation` | Editorial Split | Left muted label `Idea Articulation`; top-right 2-line white headline (3-5 words); bottom-right muted paragraph connecting real business advantage to geometric mark construction. |

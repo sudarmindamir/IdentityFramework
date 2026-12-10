@@ -90,7 +90,7 @@ cp -r skills/logo-identity-framework .cursor/skills/          # Cursor
 
 ## Test prompt
 
-> Using the Logo Identity Framework, analyze this brand audit, moodboard, brief, and website copy. Output the positioning synthesis, the four analytical tables, three monochrome Logo Form explorations as SVG, the critical evaluation, and a 16:9 dark Swiss-modernist deck as a single HTML file.
+> Using the Logo Identity Framework, analyze this brief, moodboard, and website copy. Output the positioning synthesis, the four analytical tables, three monochrome Logo Form explorations as SVG, the critical evaluation, and a 16:9 dark Swiss-modernist deck as a single HTML file.
 
 Expected first response: a short input inventory, any assumptions, the positioning synthesis, then the Semiotics Lock table. Logo Forms arrive as inline SVG (or generated images plus SVG), never as prose descriptions.
 

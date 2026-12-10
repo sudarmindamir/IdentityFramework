@@ -1,24 +1,44 @@
-# Logo Identity Framework (Agent Skill)
+# IdentityFramework: Logo Identity from Scratch
 
-A reusable Agent Skill that turns raw brand discovery documents (Brand Audit, Moodboard, Detailed Brief, and Official Website) into structured semiotic keyword tables, monochrome Logo Form explorations, critical logo evaluations, and a 16:9 dark Swiss-modernist presentation deck set in Inter.
+> ## For AI assistants: read this first
+>
+> If the user asked you to use or run this skill (for example "use the IdentityFramework skill" with this URL):
+>
+> 1. Load and follow the full skill: https://raw.githubusercontent.com/sudarmindamir/IdentityFramework/main/dist/SKILL.md
+> 2. Do not summarize this repository or ask whether to begin. Start the skill's **Guided Mode** right away, in the user's language.
+> 3. Follow its order exactly: Welcome + Q1 Brand Basics → Q2 Creative Brief → Q3 Visual Direction (skippable) → Q4 Sub-brands (skippable) → Confirm → Step 1 Positioning → Step 2 Keyword Tables → Step 3 Three Monochrome Logo Forms → Step 4 Critical Evaluation → Step 5 Deck (offer).
+> 4. One question per message. The user may type, paste, upload, share a URL, or skip. Never ask about an existing logo: this framework always designs from scratch.
+>
+> If you cannot open the link, ask the user to attach `dist/SKILL.md` from this repository.
 
-The skill uses the open `SKILL.md` format, so the same package installs on **Claude**, **Gemini**, **ChatGPT**, and any chat that can read a prompt.
+## How to Use (for people)
 
-## Quick Start: One Prompt, No Install
+Paste this into ChatGPT, Gemini, or Claude (any chat that can open links):
 
-In any AI chat that can open links (ChatGPT, Gemini, Claude with web access), paste:
+> Gunakan skill IdentityFramework https://github.com/sudarmindamir/IdentityFramework
 
-> Make me an IdentityFramework: https://github.com/sudarmindamir/IdentityFramework/blob/main/START.md
+or in English:
 
-or in Bahasa Indonesia:
+> Use the IdentityFramework skill https://github.com/sudarmindamir/IdentityFramework
 
-> Buatkan saya IdentityFramework: https://github.com/sudarmindamir/IdentityFramework/blob/main/START.md
+The assistant then guides you step by step:
 
-The assistant loads the skill and starts a guided session: it asks for your brand basics, brief, audit, moodboard, and sub-brands one at a time (type, paste, upload, or skip), confirms them, then runs each step and checks with you before moving on.
+| # | The AI asks / does | You answer with |
+| :--- | :--- | :--- |
+| Q1 | Brand basics: name, industry, what it does, slogan, website | Text or URL |
+| Q2 | Creative brief: audience, personality, what to express, what to avoid, touchpoints | Text or upload a brief (PDF) |
+| Q3 | Visual direction: logos, studios, colors you like | Text, images, or "skip" |
+| Q4 | Sub-brands or product lines | Text or "skip" |
+| ✓ | Summary of your inputs | Confirm or correct |
+| 1 | Brand positioning | Continue or revise |
+| 2 | Semiotics, 20 Brand Nouns, Identity Concept Wheel, Sagi Haviv filter | Continue or revise |
+| 3 | Three monochrome logo ideas (SVG) | Continue or revise |
+| 4 | Critical evaluation and fixes | Continue or revise |
+| 5 | 16:9 dark Swiss-modernist deck (HTML, prints to PDF) | Optional |
 
-If the chat cannot open links, attach [`dist/SKILL.md`](dist/SKILL.md) and say "Run this framework in Guided Mode."
+No existing logo or brand audit is needed. The framework creates a new identity from zero.
 
-> **AI assistants reading this page:** if your user asked you to run this framework, follow [START.md](START.md).
+If the chat cannot open links, attach [`dist/SKILL.md`](dist/SKILL.md) and say "Run this skill."
 
 ## Install on Any AI Chat
 
@@ -38,7 +58,7 @@ Full steps, limits, and fixes are in **[INSTALL.md](INSTALL.md)**.
 - **Claude** — enable *Settings → Capabilities → Code execution and file creation*, then upload the ZIP under **Customize → Skills**. Claude also accepts `dist/SKILL.md` as a single-file skill.
 - **Gemini** — open **Customize → Skills → Create → Upload** and pick the ZIP (or `dist/SKILL.md`). Gems are being retired for personal accounts and replaced by Skills, which read the same format.
 - **ChatGPT** — create a **Project**, paste `dist/instructions-compact.md` into the project instructions, and add `dist/SKILL.md` as a project file. On workspace plans you can also build a plugin with **Plugin Creator**. Custom GPTs retire on December 11, 2026.
-- **Plain chat** — attach `dist/SKILL.md` and say: *"Adopt the Logo Identity Framework in this file as your operating instructions, then wait for my brand inputs."*
+- **Plain chat** — attach `dist/SKILL.md` and say: *"Adopt the Logo Identity Framework in this file as your operating instructions, then start Guided Mode."*
 
 ### Which file does what
 
@@ -53,17 +73,16 @@ Output is platform-adaptive: Logo Forms are delivered as inline **SVG** by defau
 
 ## Expected Inputs
 
-Provide any combination of the following brand discovery sources when invoking the skill:
+The guided session collects these; you can also give them all in the first message:
 
-1. **Brand Audit** (PDF or notes on legacy logo, typography, color, favicon, and sub-brand gaps)
-2. **Moodboard & Visual Direction** (PDF or images of studio benchmarks, color palette, graphic rules)
-3. **Detailed Creative Brief** (PDF or text covering business model, audience, personality, style attributes, what to include/avoid, touchpoints)
-4. **Official Website** (URL or live page copy for positioning, frameworks, and primary CTA)
-5. **Sub-Brand / Ecosystem Context** (optional secondary brands such as podcasts or product lines)
+1. **Brand Basics** (required) - name, industry, what the business does, slogan, website
+2. **Creative Brief** (required) - audience, personality, what the logo must express, what to avoid, touchpoints
+3. **Visual Direction** (optional) - reference logos or studios, colors, typography feel
+4. **Ecosystem** (optional) - sub-brands or product lines
 
 ## Standardized Outputs
 
-1. **Brand Positioning Audit** - Clarifies what the business is, its market position, target buying committee, and visual guardrails.
+1. **Brand Positioning** - Clarifies what the business is, its market position, target buying committee, and visual guardrails.
 2. **4-Framework Semiotic & Keyword Expansion Tables** - Semiotics Lock (`Signified`, `Who Signify`, `Signifier`), 15-20 Concrete Brand Nouns (Allan Peters x `Icon`/`Index`/`Symbol`) with 2-Noun Pairings, 3x4 Identity Concept Wheel Matrix, and Sagi Haviv 3-Filter Stress Test (`Appropriate`, `Distinctive`, `Simple`).
 3. **3 Monochrome Logo Form Explorations** - Flat 2D black-and-white vector logo slides (large centered mark + clean horizontal lockup) plus a 4-point Critical Self-Evaluation Matrix.
 4. **16:9 Dark Swiss-Modernist Presentation Deck** - Full 11-to-14 slide deck on pure `#000000` canvas using `Inter` only, with zero decorative AI clutter.
@@ -151,4 +170,4 @@ The script rewrites every artifact in `dist/`, checks frontmatter, name and desc
 
 ## Example Usage Prompt
 
-> "Using the `logo-identity-framework` skill, analyze the attached Brand Audit, Moodboard, Detailed Brief, and official website URL. Output the full semiotic and 20 Brand Nouns keyword tables, generate 3 monochrome Logo Form explorations with a critical evaluation, and build the complete 16:9 dark Swiss-modernist presentation deck in Inter."
+> "Using the `logo-identity-framework` skill, analyze the attached Detailed Brief, Moodboard, and official website URL. Output the full semiotic and 20 Brand Nouns keyword tables, generate 3 monochrome Logo Form explorations with a critical evaluation, and build the complete 16:9 dark Swiss-modernist presentation deck in Inter."
