@@ -40,6 +40,8 @@ No existing logo or brand audit is needed. The framework creates a new identity 
 
 If the chat cannot open links, attach [`dist/SKILL.md`](dist/SKILL.md) and say "Run this skill."
 
+**Ready-to-paste prompts, step-by-step usage, and troubleshooting (Bahasa Indonesia + English): [PROMPTS.md](PROMPTS.md)**
+
 ## Install on Any AI Chat
 
 `dist/` ships ready-to-upload artifacts. No build step, no local setup.
