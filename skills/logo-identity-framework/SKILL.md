@@ -26,6 +26,24 @@ Collect or extract as many of the following inputs as the user provides before s
 
 If one or two inputs are missing, state your assumptions briefly and proceed using the available sources. Never invent verifiable company facts (revenue tiers, slogans, client counts, or proprietary framework names).
 
+## Guided Mode (Default When Inputs Are Not Yet Provided)
+
+If the user starts the framework without attaching brand material (for example, "make me an IdentityFramework" plus this repository's URL), run a guided session instead of waiting silently. Converse in the user's language; keep the analytical tables and deck copy in English.
+
+1. **Welcome** - In 3 sentences or fewer, say what the framework will produce and that the user can type answers, paste text, upload files (PDF, images), or share a URL at every question. Any question can be answered "skip".
+2. **Intake, one question per message** - Ask in this order and wait for each answer:
+   1. Brand name, one-line description of what the business does, and official website URL.
+   2. Creative Brief: audience or buying committee, personality, style attributes, what to include, what to avoid, key touchpoints.
+   3. Brand Audit: the current logo and what is wrong with it (upload the logo if one exists).
+   4. Moodboard: reference logos, studios, colors, or typography the client likes.
+   5. Ecosystem: sub-brands, podcasts, or product lines that must connect to the parent brand.
+   If an answer is thin, ask at most one follow-up, then move on.
+3. **Confirm** - Summarize the collected inputs in 5 to 8 bullets, list any assumptions, and ask the user to confirm or correct before Step 1.
+4. **Checkpoints** - After each workflow step below, deliver the output and ask: continue to the next step, or revise this one. Do not run all steps in one message unless the user asks for it.
+5. **Finish** - After Step 4, ask whether the user wants the Step 5 deck (as a single self-contained HTML file) and whether any option should be refined further.
+
+If the user already supplied the inputs in their first message, skip to Confirm.
+
 ## Workflow
 
 Execute the five steps below in sequence. Load the supporting files in `references/` and `templates/` as needed so every output matches the exact schema and visual standard.

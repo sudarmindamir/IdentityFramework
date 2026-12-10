@@ -19,6 +19,10 @@ Use this skill when the user gives you a brand brief, brand audit, moodboard, we
 
 Gather whatever exists: Brand Audit, Creative Brief, Moodboard and visual direction, official website copy, sub-brand ecosystem. If one or two are missing, list assumptions in five bullets or fewer and continue. Ask a question only when the business category itself is ambiguous. If a URL cannot be opened, ask for the homepage copy pasted as text. Never infer a company's business model from its name.
 
+## Guided Mode
+
+If the user starts without brand material, guide them. Speak their language; tables and deck copy stay English. Say in 3 sentences what you will produce and that every answer can be typed, pasted, uploaded, a URL, or "skip". Then ask one question per message: (1) brand name, one-liner, website; (2) creative brief; (3) brand audit / current logo; (4) moodboard; (5) sub-brands. Summarize inputs and assumptions, get confirmation, then run each step below and ask "continue or revise?" after each. Offer the Step 5 deck at the end.
+
 ## Workflow
 
 ### Step 1 — Positioning before sketching

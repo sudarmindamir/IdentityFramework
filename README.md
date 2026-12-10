@@ -4,6 +4,22 @@ A reusable Agent Skill that turns raw brand discovery documents (Brand Audit, Mo
 
 The skill uses the open `SKILL.md` format, so the same package installs on **Claude**, **Gemini**, **ChatGPT**, and any chat that can read a prompt.
 
+## Quick Start: One Prompt, No Install
+
+In any AI chat that can open links (ChatGPT, Gemini, Claude with web access), paste:
+
+> Make me an IdentityFramework: https://github.com/sudarmindamir/IdentityFramework/blob/main/START.md
+
+or in Bahasa Indonesia:
+
+> Buatkan saya IdentityFramework: https://github.com/sudarmindamir/IdentityFramework/blob/main/START.md
+
+The assistant loads the skill and starts a guided session: it asks for your brand basics, brief, audit, moodboard, and sub-brands one at a time (type, paste, upload, or skip), confirms them, then runs each step and checks with you before moving on.
+
+If the chat cannot open links, attach [`dist/SKILL.md`](dist/SKILL.md) and say "Run this framework in Guided Mode."
+
+> **AI assistants reading this page:** if your user asked you to run this framework, follow [START.md](START.md).
+
 ## Install on Any AI Chat
 
 `dist/` ships ready-to-upload artifacts. No build step, no local setup.
