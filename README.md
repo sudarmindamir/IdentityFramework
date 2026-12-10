@@ -2,24 +2,38 @@
 
 A reusable Agent Skill that turns raw brand discovery documents (Brand Audit, Moodboard, Detailed Brief, and Official Website) into structured semiotic keyword tables, monochrome Logo Form explorations, critical logo evaluations, and a 16:9 dark Swiss-modernist presentation deck set in Inter.
 
-## Repository Structure
+The skill uses the open `SKILL.md` format, so the same package installs on **Claude**, **Gemini**, **ChatGPT**, and any chat that can read a prompt.
 
-```text
-logo-identity-framework/
-├── README.md
-├── LICENSE
-├── .gitignore
-└── skills/
-    └── logo-identity-framework/
-        ├── SKILL.md
-        ├── references/
-        │   ├── frameworks-guide.md
-        │   ├── presentation-spec.md
-        │   └── logo-prompt-patterns.md
-        └── templates/
-            ├── keyword-expansion-tables.md
-            └── slide-deck-blueprint.md
-```
+## Install on Any AI Chat
+
+`dist/` ships ready-to-upload artifacts. No build step, no local setup.
+
+| Platform | Install | Upload |
+| :--- | :--- | :--- |
+| **Claude** (claude.ai, desktop) | Customize → Skills → Add → Upload skill | `dist/logo-identity-framework.zip` |
+| **Gemini** | Customize → Skills → Create → Upload | `dist/logo-identity-framework.zip` |
+| **ChatGPT** | Project instructions + project files, or a plugin | `dist/instructions-compact.md` + `dist/SKILL.md` |
+| **Any other chat** | Attach or paste | `dist/SKILL.md` |
+
+Full steps, limits, and fixes are in **[INSTALL.md](INSTALL.md)**.
+
+### 60-second installs
+
+- **Claude** — enable *Settings → Capabilities → Code execution and file creation*, then upload the ZIP under **Customize → Skills**. Claude also accepts `dist/SKILL.md` as a single-file skill.
+- **Gemini** — open **Customize → Skills → Create → Upload** and pick the ZIP (or `dist/SKILL.md`). Gems are being retired for personal accounts and replaced by Skills, which read the same format.
+- **ChatGPT** — create a **Project**, paste `dist/instructions-compact.md` into the project instructions, and add `dist/SKILL.md` as a project file. On workspace plans you can also build a plugin with **Plugin Creator**. Custom GPTs retire on December 11, 2026.
+- **Plain chat** — attach `dist/SKILL.md` and say: *"Adopt the Logo Identity Framework in this file as your operating instructions, then wait for my brand inputs."*
+
+### Which file does what
+
+| File | What it is |
+| :--- | :--- |
+| `dist/logo-identity-framework.zip` | Canonical skill package: `SKILL.md` + `references/` + `templates/`, with the skill folder at the archive root (required by Claude and Gemini) |
+| `dist/SKILL.md` | The entire skill flattened into one file, with all reference material appended as an appendix |
+| `dist/instructions-compact.md` | ~6 KB behavior layer for size-limited instruction boxes (ChatGPT, Gemini, system prompts) |
+| `dist/INSTALL.md` | Per-platform setup and troubleshooting |
+
+Output is platform-adaptive: Logo Forms are delivered as inline **SVG** by default (no image generator needed), and the 16:9 deck as a single self-contained HTML file that prints to PDF.
 
 ## Expected Inputs
 
@@ -38,37 +52,53 @@ Provide any combination of the following brand discovery sources when invoking t
 3. **3 Monochrome Logo Form Explorations** - Flat 2D black-and-white vector logo slides (large centered mark + clean horizontal lockup) plus a 4-point Critical Self-Evaluation Matrix.
 4. **16:9 Dark Swiss-Modernist Presentation Deck** - Full 11-to-14 slide deck on pure `#000000` canvas using `Inter` only, with zero decorative AI clutter.
 
-## Step 1: Upload This Skill to GitHub
+## Repository Structure
 
-Unzip this package, initialize Git inside the `logo-identity-framework/` folder, and push to a new GitHub repository:
-
-```bash
-cd logo-identity-framework
-git init
-git add .
-git commit -m "Add logo-identity-framework agent skill"
-git branch -M main
-git remote add origin https://github.com/<your-username>/logo-identity-framework.git
-git push -u origin main
+```text
+IdentityFramework/
+├── README.md
+├── INSTALL.md
+├── LICENSE
+├── VERSION
+├── .gitignore
+├── skills/
+│   └── logo-identity-framework/      # canonical skill (single source of truth)
+│       ├── SKILL.md
+│       ├── references/
+│       │   ├── frameworks-guide.md
+│       │   ├── presentation-spec.md
+│       │   └── logo-prompt-patterns.md
+│       └── templates/
+│           ├── keyword-expansion-tables.md
+│           └── slide-deck-blueprint.md
+├── portable/
+│   └── instructions-compact.md       # behavior layer for size-limited chat fields
+├── scripts/
+│   └── build.py                      # builds and validates dist/
+└── dist/                             # generated, committed for direct download
+    ├── SKILL.md
+    ├── instructions-compact.md
+    ├── INSTALL.md
+    └── logo-identity-framework.zip
 ```
 
-## Step 2: Install via AI Agent
+## Install for Agent CLIs
 
-### Universal Agent Skills CLI (Recommended)
+### Universal Agent Skills CLI
 
 Works across Claude Code, Cursor, Gemini CLI, Codex, Windsurf, and compatible agents:
 
 ```bash
-npx skills add <your-username>/logo-identity-framework
+npx skills add sudarmindamir/IdentityFramework
 ```
 
 To install globally across all projects:
 
 ```bash
-npx skills add <your-username>/logo-identity-framework -g
+npx skills add sudarmindamir/IdentityFramework -g
 ```
 
-### Manual Installation by Agent
+### Manual installation
 
 If your AI agent loads skills from a local skills directory, clone the repo and copy `skills/logo-identity-framework`:
 
@@ -92,6 +122,16 @@ If your AI agent loads skills from a local skills directory, clone the repo and 
   mkdir -p ~/.codex/skills
   cp -r skills/logo-identity-framework ~/.codex/skills/
   ```
+
+## Build the Portable Package
+
+`dist/` is generated from `skills/` and `portable/`. After editing either, rebuild and re-validate:
+
+```bash
+python3 scripts/build.py
+```
+
+The script rewrites every artifact in `dist/`, checks frontmatter, name and description limits, referenced files, archive structure, file count, total size, and unsupported file types.
 
 ## Example Usage Prompt
 
